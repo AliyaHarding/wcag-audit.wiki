@@ -21,5 +21,3 @@ After doing an accessibility analysis scan using Lighthouse in Google Chrome, th
 - **`[user-scalable="no"]` is not used in the `<meta name="viewport">` element and the `[maximum-scale]` attribute is not less than 5.**
   - Because of this, users that have problems seeing/reading small text can zoom in the webpage to read smaller text better by making them bigger and easier to read.
   - The reason why this is important is because if they were to have it in the `<meta name="viewport">` element that would mean that people that can't read smaller text, won't be able to zoom in on the text they would like to read.
-
-- 
