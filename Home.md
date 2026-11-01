@@ -14,6 +14,9 @@ Ik heb het volgende getest:
 
 Na het doen van een toegankelijkheidstest met Lighthouse in Google Chrome, kan je hieronder zien hoe toegankelijk de website is.
 
+<img width="1470" height="956" alt="Screenshot 2026-10-20 at 21 24 35" src="https://github.com/user-attachments/assets/434b8b63-32a3-45c3-a823-787760d5af30" />
+
+
 ### Passed audits
 
 - **`<html>` element heeft een `[lang]` attribuut**
