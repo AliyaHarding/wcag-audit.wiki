@@ -13,11 +13,10 @@ Ik heb het volgende getest:
 ## Accessibility
 
 Na het doen van een toegankelijkheidstest met Lighthouse in Google Chrome, kan je hieronder zien hoe toegankelijk de website is.
+<img width="1470" height="956" alt="Screenshot 2026-10-20 at 21 24 35" src="https://github.com/user-attachments/assets/629de5fb-1843-4358-8c44-d941069d432e" />
 
-<img width="1470" height="956" alt="Screenshot 2026-10-20 at 21 24 35" src="https://github.com/user-attachments/assets/434b8b63-32a3-45c3-a823-787760d5af30" />
 
-
-### Passed audits
+### Geslaagde testen
 
 - **`<html>` element heeft een `[lang]` attribuut**
   - De website gebruikt Nederlands als hoofdtaal. Dit is belangrijk omdat screenreaders moeten weten welke taal ze moeten gebruiken als ze de tekst voorlezen.
@@ -28,7 +27,7 @@ Na het doen van een toegankelijkheidstest met Lighthouse in Google Chrome, kan j
   - Dit is handig voor mensen die het toetsenbord gebruiken. Ze kunnen hiermee de navigatie overslaan en direct naar de inhoud of zoekbalk gaan.
   - Hierdoor hoeven ze niet steeds door alle navigatielinks heen te gaan.
 
-### Not applicable audits
+### Niet van toepassing
 
 - **Button, link en menuitem elementen hebben duidelijke namen**
   - Deze test is niet van toepassing omdat Lighthouse geen elementen heeft gevonden die deze specifieke test nodig hadden.
@@ -46,7 +45,7 @@ Na het doen van een toegankelijkheidstest met Lighthouse in Google Chrome, kan j
 
 Na het bekijken van de website heb ik gekeken naar welke onderdelen je met een toetsenbord kunt gebruiken.
 
-### Passed audits
+### Geslaagde testen
 
 - **Links om de navigatie over te slaan**
   - HEMA heeft een link met de tekst "ga naar hoofdinhoud". Hiermee kunnen gebruikers de navigatie overslaan en direct naar de hoofdinhoud gaan.
@@ -56,7 +55,7 @@ Na het bekijken van de website heb ik gekeken naar welke onderdelen je met een t
   - De website heeft verschillende links en knoppen om door de categorieën te gaan, de zoekbalk te openen en andere onderdelen van de website te gebruiken.
   - Dit is belangrijk omdat mensen die een toetsenbord gebruiken dezelfde dingen moeten kunnen doen als mensen die een muis gebruiken.
 
-### Failed audits
+### Niet geslaagde testen
 
 - **De volgorde van de toetsenbordnavigatie moet gecontroleerd worden**
   - Een gebruiker moet op een logische manier door de website kunnen gaan door op de Tab-toets te drukken.
@@ -72,7 +71,7 @@ Voor deze test heb ik gekeken naar hoe de HEMA website is opgebouwd voor mensen 
 
 Een screenreader leest de inhoud van een website hardop voor. Hierdoor kunnen mensen die moeite hebben met zien de website toch begrijpen en gebruiken.
 
-### Passed audits
+### Geslaagde testen
 
 - **Afbeeldingen hebben beschrijvingen**
   - De website heeft afbeeldingen met beschrijvingen zoals "nieuw", "feestdagen", "baby" en "dames".
@@ -83,7 +82,7 @@ Een screenreader leest de inhoud van een website hardop voor. Hierdoor kunnen me
   - De website heeft verschillende links met namen zoals "klantenservice", "winkels" en "inspiratie".
   - Hierdoor kunnen mensen die een screenreader gebruiken beter begrijpen waar de links naartoe gaan.
 
-### Failed audits
+### Niet geslaagde testen
 
 - **Sommige afbeeldingen moeten gecontroleerd worden op alternatieve tekst**
   - Afbeeldingen die belangrijke informatie bevatten, moeten een alternatieve tekst hebben die uitlegt wat er op de afbeelding staat.
@@ -97,7 +96,7 @@ Een screenreader leest de inhoud van een website hardop voor. Hierdoor kunnen me
 
 Voor deze test heb ik gekeken naar de verschillende interactieve onderdelen op de HEMA website en hoe gebruikers deze kunnen gebruiken.
 
-### Passed audits
+### Geslaagde testen
 
 - **Zoekbalk**
   - HEMA heeft een zoekbalk waar gebruikers kunnen zoeken naar producten die ze willen kopen.
@@ -112,7 +111,7 @@ Voor deze test heb ik gekeken naar de verschillende interactieve onderdelen op d
   - Deze velden hebben teksten zoals "e-mailadres" en "vul postcode of plaats in".
   - Hierdoor weten gebruikers welke informatie ze moeten invullen.
 
-### Failed audits
+### Niet geslaagde testen
 
 - **Interactieve elementen moeten met een toetsenbord te gebruiken zijn**
   - Alle interactieve onderdelen moeten te gebruiken zijn zonder dat je een muis nodig hebt.
@@ -126,7 +125,7 @@ Voor deze test heb ik gekeken naar de verschillende interactieve onderdelen op d
 
 Voor deze test heb ik gekeken naar de headings en landmarks op de HEMA website en hoe deze zijn opgebouwd.
 
-### Passed audits
+### Geslaagde testen
 
 - **Headings worden gebruikt om verschillende onderdelen te verdelen**
   - De website heeft verschillende headings, zoals "doordraaikorting", "nu in de aanbieding", "nog meer HEMA" en "ontdek alles".
@@ -141,7 +140,7 @@ Voor deze test heb ik gekeken naar de headings en landmarks op de HEMA website e
   - Onderaan de website staan verschillende onderdelen, zoals klantenservice, over ons en internationaal.
   - Hierdoor kunnen gebruikers extra informatie vinden zonder de hele website te hoeven doorzoeken.
 
-### Failed audits
+### Niet geslaagde testen
 
 - **De volgorde van de headings moet gecontroleerd worden**
   - Headings moeten een logische volgorde hebben. Je begint met een H1 en gebruikt daarna H2 en H3 voor de verschillende onderdelen.
