@@ -1,6 +1,6 @@
 # WCAG Audit – HEMA
 
-Voor deze WCAG Audit heb ik gekozen om de website van [[HEMA](https://www.hema.nl/)](https://www.hema.nl/) te bekijken.
+Voor deze WCAG Audit heb ik gekozen om de website van [HEMA](https://www.hema.nl/) te bekijken.
 
 Ik heb het volgende getest:
 
